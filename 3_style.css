@@ -1,0 +1,44 @@
+.upper_area{
+	height: 60px;
+	width: 100%;
+	float: left;
+	background-color: black;
+}
+.upper_area img{
+	height: 50px;
+	width: 160px;
+	float: left;
+	margin-left: 20px;
+}
+.upper_area button{
+	height: 40px;
+	width: 100px;
+	float: right;
+	margin-right: 20px;
+	margin-top: 10px;
+	border-radius: 10px;
+	background-color: green;
+	color: white;
+	font-size: 20px;
+}
+@media(max-width:667px){
+	.upper_area{
+		height: 60px;
+		width: 100%;
+	}
+	.a button{
+		width: 150px;
+	}
+}
+.top_area2{
+	height: 100px;
+	width: 100%;
+	float: left;
+	background-color: red;
+}
+.top_area_logo{
+	height: 150px;
+	width: 100%;
+	float: left;
+	background-color: skyblue;
+}
